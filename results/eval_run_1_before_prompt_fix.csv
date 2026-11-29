@@ -1,0 +1,51 @@
+case_id,source,title,category,expected_category,category_ok,assets,expected_assets,assets_ok,effective_at,expected_effective_at,date_ok
+A01,okx,OKX to support AERGO crypto migration,network_change,network_change,True,"AERGO, HPP",AERGO,True,2026-07-24 08:00,2026-07-24 08:00,True
+A02,okx,OKX to support OM crypto migration in EEA,network_change,network_change,True,"OM, MANTRA",OM,True,2026-02-23 07:00,2026-02-23 07:00,True
+A03,okx,"OKX to delist ULTI, GEAR, VRA, DAO, CXT and ELON in EEA",delisting,delisting,True,"ULTI, GEAR, VRA, DAO, CXT, ELON",ULTI;GEAR;VRA;DAO;CXT;ELON,True,2026-01-20 08:00,2026-01-20 08:00,True
+A04,okx,OKX to support FXS crypto migration in EEA,network_change,network_change,True,"FXS, FRAX",FXS,True,2025-12-23 08:00,2025-12-23 08:00,True
+A05,okx,OKX completed VELODROME token migration,network_change,network_change,True,"VELODROME, AERO",AERO,True,2026-11-10 06:00,2026-11-10 06:00,True
+A06,okx,OKX to support VELODROME crypto migration,network_change,network_change,True,"VELODROME, AERO",VELODROME,True,2026-10-30 03:00,2026-10-30 03:00,True
+A07,okx,OKX to list SLX/USDT (Solstice) for spot trading,listing,listing,True,SLX,SLX,True,2026-07-10 02:00,2026-07-10 02:00,True
+A08,okx,OKX will launch PROS/USD and PROS/EUR for spot trading,listing,listing,True,PROS,PROS,True,2026-05-13 11:00,2026-05-13 11:00,True
+A09,okx,OKX to cease deposits and withdrawals of GMT on the Solana network,deposit_withdrawal,deposit_withdrawal,True,GMT,GMT,True,2026-11-05 08:00,2026-11-05 08:00,True
+A10,okx,OKX to cease deposits and withdrawals on the Lisk network,deposit_withdrawal,deposit_withdrawal,True,LSK,LSK,True,2026-10-06 06:00,2026-10-06 06:00,True
+A11,okx,OKX to support LSK on the Ethereum (ERC-20) network,deposit_withdrawal,deposit_withdrawal,True,LSK,LSK,True,2026-09-18 02:00,2026-09-18 02:00,True
+A12,okx,OKX to support USDC on the Arc chain,deposit_withdrawal,deposit_withdrawal,True,USDC,USDC,True,2026-09-16 04:00,2026-09-16 04:00,True
+A13,okx,OKX to discontinue spot margin trading in Futures mode,trading_rule_change,trading_rule_change,True,,,True,2026-11-24 09:00,2026-11-24 09:00,True
+A14,okx,"OKX to Perform Scheduled Maintenance on Nitro Spreads on Oct 27, 2026",maintenance,maintenance,True,,,True,2026-10-27 02:30,2026-10-27 02:30,True
+A15,okx,"OKX to Perform Scheduled Maintenance on the RFQ System on Oct 22, 2026",maintenance,maintenance,True,,,True,2026-10-22 09:30,2026-10-22 09:30,True
+A16,bybit,"New listing: Listing of DISUSDT on Bybit TradFi Perpetual on Nov 27, 2026, 10:30AM UTC",listing,listing,True,DIS,DIS,True,2026-11-27 10:30,2026-11-27 10:30,True
+A17,bybit,"New listing: Listing of NVDUSDT on Bybit TradFi Perpetual on Nov 27, 2026, 10:30AM UTC",listing,listing,True,NVD,NVD,True,2026-11-27 10:30,2026-11-27 10:30,True
+A18,bybit,"New listing: Listing of SNDQUSDT on Bybit TradFi Perpetual on Nov 27, 2026, 10:30AM UTC",listing,listing,True,SNDQ,SNDQ,True,2026-11-27 10:30,2026-11-27 10:30,True
+A19,bybit,"New listing: Listing of ANDDUSDT on Bybit TradFi Perpetual on Nov 25, 2026, 11:30AM UTC",listing,listing,True,ANDD,ANDD,True,2026-11-25 11:30,2026-11-25 11:30,True
+A20,bybit,"Delisting of ETCUSD, APTUSD & OPUSD Inverse Perpetual Contracts",delisting,delisting,True,"ETC, APT, OP",ETC;APT;OP,True,2026-11-27 10:00,2026-12-02 09:00,False
+A21,bybit,"Bybit Alpha to Delist 1 Token(s) on Nov 26, 2026",delisting,delisting,True,KOR,KOR,True,2026-11-26 15:00,2026-11-26 15:00,True
+A22,bybit,"Bybit to Delist 1 Token(s) on Nov 30, 2026",delisting,delisting,True,KOR,KOR,True,2026-11-26 14:00,2026-11-26 14:00,True
+A23,bybit,Delisting of STORJUSDT Perpetual Contract,delisting,delisting,True,STORJ,STORJ,True,2026-11-27 09:00,2026-11-27 09:00,True
+A24,bybit,Bybit to Support Zigchain (ZIG) v6.1.0 Network Upgrade,network_change,network_change,True,ZIG,ZIG,True,2026-11-27 09:00,2026-11-27 09:00,True
+A25,bybit,"Bybit to Support STABLE (STABLE) Network Upgrade (Nov 27, 2026)",network_change,network_change,True,STABLE,STABLE,True,2026-11-27 08:30,2026-11-27 08:30,True
+A26,bybit,Bybit to Support Babylon (BABY1) v4.8.0 Network Upgrade,network_change,network_change,True,BABY1,BABY1|BABY,True,2026-11-26 11:30,2026-11-26 11:30,True
+A27,bybit,Index Constituent and Weight Adjustments During Special Risk Events,trading_rule_change,trading_rule_change,True,,,True,,,True
+A28,bybit,TradFi stock listing: ANT CFDs now live on Bybit TradFi!,listing,listing,True,ANT,ANT,True,2026-11-26 10:00,,False
+A29,bybit,Bybit P2P Merchant Leaderboard: Earn Up to 350 USDT in Weekly Rewards!,campaign,campaign,True,USDT,,False,2026-11-24 10:26,,False
+A30,bybit,Strategy Backtesting Is Now Live for Grid Bots,product_launch,product_launch,True,,,True,2026-11-24 10:00,,False
+A31,binance,Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-11-27),listing,listing,True,"XIAOMI, HK1888",XIAOMI;HK1888,True,2026-11-27 02:30,2026-11-27 02:30,True
+A32,binance,Binance Will Add 5 bStocks Tokenized Securities as Collateral Asset - 2026-11-25,trading_rule_change,trading_rule_change,True,"ARTYB, FRHCB, IBITB, IGVB, SOXXB",ARTYB;FRHCB;IBITB;IGVB;SOXXB,True,2026-11-25 12:00,2026-11-25 12:00,True
+A33,binance,Binance Exchange Adds New bStocks Trading Pairs on Binance Spot/Convert and Extends Zero Maker Fee Promotion - 2026-11-25,listing,listing,True,"ARTYB, FRHCB, IBITB, IGVB, SOXXB",ARTYB;FRHCB;IBITB;IGVB;SOXXB,True,2026-11-25 03:00,2026-11-25 12:00,False
+A34,binance,Binance Will Launch Stock Options on Anthropic (ANT),listing,listing,True,ANT,ANT,True,2026-11-23 14:30,2026-11-23 14:30,True
+A35,binance,SAFU Update: Adjusting Fund Holdings,other,other,True,"BTC, USDC",,True,2026-11-28 06:00,,False
+A36,binance,"Binance Will Support the Cash Dividend Distribution of SK hynix Inc. (SKHY), The Goldman Sachs Group, Inc (GS) and Zoom Communications, Inc. (ZM) via bStocks",corporate_action,corporate_action,True,"SKHYB, GSB, ZMB",SKHYB|SKHY;GSB|GS;ZMB|ZM,True,2026-11-27 23:00,2026-11-27 23:00,True
+A37,binance,"Binance Will Support the Cash Dividend Distribution of The Wendy's Company (WEN), NVIDIA Corporation (NVDA), Qualcomm Incorporated (QCOM), PayPal Holdings, Inc. (PYPL), and Western Digital Corporation (WDC) via bStocks",corporate_action,corporate_action,True,"WEN, NVDA, QCOM, PYPL, WDC, WENB, NVDAB, QCOMB, PYPLB, WDCB",WENB|WEN;NVDAB|NVDA;QCOMB|QCOM;PYPLB|PYPL;WDCB|WDC,True,2026-11-30 23:00,2026-11-30 23:00,True
+A38,binance,Service Recovery Update: Withdrawals Recovery Work Complete (2026-11-26),deposit_withdrawal,other,True,,,True,2026-11-26 18:30,,False
+A39,binance,Notice of Removal of Spot Trading Pairs - 2026-11-20,delisting,delisting,True,"GAS, HBAR, HIVE, KSM, ZAMA",GAS;HBAR;HIVE;KSM;ZAMA,True,2026-11-20 03:00,2026-11-20 03:00,True
+A40,binance,Notice of Removal of Spot Trading Pairs - 2026-10-30,delisting,delisting,True,"AAVE, ATOM, CAKE, DASH, ETC, ICP, PENDLE, RENDER, TAO, THETA, XAUT, XTZ",AAVE;ATOM;CAKE;DASH;ETC;ICP;PENDLE;RENDER;TAO;THETA;XAUT;XTZ,True,2026-10-30 03:00,2026-10-30 03:00,True
+A41,binance,Notice of Removal of Margin Trading Pairs - 2026-10-30,delisting,delisting,True,"RE, 币安人生, KAT, BTC, ETH, AVNT, FET, TRUMP, APT, WLFI",RE;币安人生;KAT;BTC;ETH;AVNT;FET;TRUMP;APT;WLFI,True,2026-10-30 06:00,2026-10-30 06:00,True
+A42,binance,"Binance Alpha Will Remove PTB, AA, OWL, DORA, ELIZAOS, MEMES, 哭哭马  (2026-10-23)",delisting,delisting,True,"PTB, AA, OWL, DORA, ELIZAOS, MEMES, 哭哭马",PTB;AA;OWL;DORA;ELIZAOS;MEMES;哭哭马,True,2026-10-23 09:30,2026-10-23 09:30,True
+A43,binance,Binance Will Support Scheduled Upgrade for Stock Trading Services - 2026-11-28,maintenance,maintenance,True,,,True,2026-11-28 21:50,2026-11-28 21:50,True
+A44,binance,Binance Will Support the 0G (0G) BEP20 Contract Swap,network_change,network_change,True,0G,0G,True,2026-11-30 15:00,2026-11-30 15:00,True
+A45,binance,Binance Margin System Maintenance: Certain Order Types Will Be Cancelled (2026-12-08),maintenance,maintenance,True,,,True,2026-12-08 07:00,2026-12-08 07:00,True
+A46,binance,Binance Wallet to Perform Reward Distribution System Upgrade - 2026-11-26,maintenance,maintenance,True,,,True,2026-11-26 12:00,2026-11-26 12:00,True
+A47,binance,Notice on Binance Spot API Update (2026-06-25),api_update,api_update,True,,,True,2026-07-09 07:00,2026-07-09 07:00,True
+A48,binance,Notice on Binance Spot API Update (2025-11-18),api_update,api_update,True,,,True,,,True
+A49,binance,Binance Futures API Updates (2025-10-09),api_update,api_update,True,,,True,2025-10-09 11:00,2025-10-09 11:00,True
+A50,binance,Introducing Binance Announcements WebSocket: Subscribe to Get Real-Time Updates and Promotions,api_update,api_update,True,,,True,2025-07-28 01:00,,False
